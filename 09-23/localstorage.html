@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name LocalStorage</title>
+    <script>
+        function showInfo(){
+            const name = document.querySelector('#inp_first_name');
+            const typed = document.querySelector('#typedText');
+            typed.innerHTML = name.value;
+            localStorage.setItem("FirstName", name.value);
+        }
+    </script>
+</head>
+<body>
+    <p>Introduce tu nombre</p>
+    <form label ="form1"><label>First Name</label>
+        <input type="text" id="inp_first_name" name="myFirstName" />
+    </form>
+    <button id="mybutton" onclick="showInfo()">Click to show info</button>
+    <br>
+    <p id="typedText"></p>
+</body>
+</html>

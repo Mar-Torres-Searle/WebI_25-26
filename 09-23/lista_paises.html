@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="ejemplo1" content="width=device-width, initial-scale=1.0">
+    <title>Lista paises</title>
+</head>
+<script>
+    function addCountry(country){
+        const EU_u1 = document.querySelector('#EUcountries');
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(country));
+        EU_u1.appendChild(li);
+    }
+    function deleteCountry(country){
+        //borrar un elemento existente de la lista
+        const EU_u1 = document.querySelector('#EUcountries');
+        const items = EU_u1.querySelectorAll('li');
+        for (const item of items) {
+            if (item.textContent.trim() === country) {
+                EU_u1.removeChild(item);
+                break;
+            }
+        }
+    }
+</script>
+<body>
+    <ul id="EUcountries">
+        <li>Italy</li>
+        <li>Luxembourg</li>
+        <li>Poland</li>
+    </ul>
+</body>
+<form><button id="actionItem" type="button" onclick="addCountry('Spain')">Add Countries</button></form>
+<form><button id="actionItem" type="button" onclick="deleteCountry('Spain')">Delete Countries</button></form>
+</html>

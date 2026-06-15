@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos</title>
+    <script>
+        window.addEventListener('load', (event) => {
+            element = document.querySelector('#mytext');
+            element.innerHTML = element.innerHTML +"<br>The page is now loaded!!!";
+        });
+    </script>
+</head>
+<body>
+    <p id="mytext">This is a simple page</p>
+</body>
+</html>
